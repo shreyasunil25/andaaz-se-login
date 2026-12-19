@@ -1,0 +1,140 @@
+
+.profileWrapper {
+  position: relative;
+  z-index: 20;
+}
+
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 15px;
+  border: 1px solid #d9d0c5;
+  border-radius: 30px;
+  background: transparent;
+  color: #30251f;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profileButton:hover {
+  background: #f5eee6;
+  border-color: #bd704b;
+}
+
+.avatar {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ead9c9;
+  color: #a65331;
+  font-size: 16px;
+}
+
+.arrow {
+  color: #8b7465;
+  font-size: 15px;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 245px;
+  padding: 12px;
+  border: 1px solid #e6dacf;
+  border-radius: 13px;
+  background: #fffdf9;
+  box-shadow: 0 12px 35px rgba(54, 36, 23, 0.13);
+  z-index: 22;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 10px;
+}
+
+.userInfo strong {
+  color: #38281e;
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+.userInfo span {
+  color: #958477;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.divider {
+  height: 1px;
+  margin: 7px 0;
+  background: #eee5dc;
+}
+
+.menuItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #49382e;
+  font-family: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background: #f7f0e9;
+}
+
+.menuItem span {
+  color: #bd704b;
+  font-size: 17px;
+}
+
+.signupItem {
+  width: 100%;
+  padding: 12px 10px;
+  border: none;
+  border-radius: 7px;
+  background: #bd633d;
+  color: white;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signupItem:hover {
+  background: #a95130;
+}
+
+.logout {
+  color: #a84d35;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 21;
+  border: none;
+  background: transparent;
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  .dropdown {
+    width: 220px;
+  }
+}

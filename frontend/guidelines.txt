@@ -1,0 +1,19 @@
+1.home page-
+header bar with left side 'Andaaz-Se' logo. right side with account details-logo, profile, sign in,log in.
+
+big rectangular upload button with a + sign . on the right to it 'Upload your recipe' 
+below that 'Your Recipes'
+and below that 3 horizontal postcards- each being 3 diff recipes
+
+postcard- 70% of the space needs to show the thumbnail of the video with time duration.
+rest 30% with recipe title, and a 'star' option and vertically below that in smaller font a small description of video.
+
+
+2. new recipe addition- new page
+add title option on the top left and a star option on top right, footbar needs to have on the right side a 'add timestamps' and 'tick' (accept) button side by side. 
+big video screen playing the video-with timestamps on the play, play pause button, and setting option with playback and captions on option. 
+
+on the right side of this video- transcribing (loading gif) and below it needs to show the found out timestamps like shown in youtube.
+
+scroll down and 70% of the page horizontally divided shows steps of the recipe in pointers and remaining 30 with a box showing ingredients in pointers.
+
